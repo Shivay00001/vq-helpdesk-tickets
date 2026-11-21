@@ -1,5 +1,7 @@
 # VQ Helpdesk — Support Ticketing for Small Teams
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 A Freshdesk-style helpdesk / ticketing app with Help Scout's email-like agent workspace UX. Single-page web app, **no backend, no paid APIs, works fully offline**. All data persists in the browser's `localStorage`.
 
 Built by VisionQuantech · $0 stack: HTML + CSS + vanilla JS.
